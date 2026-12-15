@@ -10,7 +10,8 @@
   },
   "dependencies": {
     "@kovapdf/krutidev-unicode": "*",
-    "@atthebunga/gurmukhi-legacy": "*"
+    "@atthebunga/gurmukhi-legacy": "*",
+    "npm-hindi-converter": "0.1.2"
   },
   "devDependencies": {
     "esbuild": "^0.25.0"
