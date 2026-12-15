@@ -1,7 +1,7 @@
 name: Indian language tools validation
 on:
   push:
-    branches: ['rebuild/indian-language-tools']
+    branches: ['release/five-converters']
     paths: ['language-tools/**', '.github/workflows/language-tools-validation.yml']
   workflow_dispatch:
 permissions:
@@ -27,20 +27,20 @@ jobs:
       - name: Collect installed package license evidence
         run: |
           mkdir -p license-evidence
-          for pkg in @kovapdf/krutidev-unicode @atthebunga/gurmukhi-legacy npm-hindi-converter; do
+          for pkg in @kovapdf/krutidev-unicode @atthebunga/gurmukhi-legacy; do
             dest="license-evidence/$(echo "$pkg" | tr '/@' '__')"
             mkdir -p "$dest"
             cp "node_modules/$pkg/package.json" "$dest/"
             find "node_modules/$pkg" -maxdepth 2 -type f \( -iname 'license*' -o -iname 'licence*' -o -iname 'copying*' -o -iname 'notice*' \) -exec cp {} "$dest/" \;
           done
-          node -e 'for(const p of ["@kovapdf/krutidev-unicode","@atthebunga/gurmukhi-legacy","npm-hindi-converter"]){const m=require("./node_modules/"+p+"/package.json");console.log(p,m.version,JSON.stringify(m.license),JSON.stringify(m.repository));}'
+          node -e 'for(const p of ["@kovapdf/krutidev-unicode","@atthebunga/gurmukhi-legacy"]){const m=require("./node_modules/"+p+"/package.json");console.log(p,m.version,JSON.stringify(m.license),JSON.stringify(m.repository));}'
       - run: npm audit --omit=dev --audit-level=high
       - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
       - run: npx playwright install --with-deps chromium
       - run: node tests/browser-smoke.mjs
       - uses: actions/upload-artifact@v4
         with:
-          name: baatbaaki-unapproved-preview
+          name: baatbaaki-five-converter-preview
           path: |
             language-tools/out
             language-tools/package-lock.json
