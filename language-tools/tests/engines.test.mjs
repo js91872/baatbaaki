@@ -13,3 +13,6 @@ test('Chanakya documented sample with conjuncts and matras',()=>assert.equal(con
 // DevLys 010 common mapping: independently documented gSA = है। (openworkstand.com/devlys-to-unicode).
 test('DevLys 010 documented sentence ending',()=>assert.equal(convert('devlys-to-unicode','gSA'),'है।'));
 test('DevLys common 010 glyphs',()=>assert.equal(convert('devlys-to-unicode','Hkkjr fnu deZ'),'भारत दिन कर्म'));
+
+import {editorial} from '../src/editorial.mjs';
+for(const t of tools){for(const [input,expected] of editorial[t.slug].examples){test(t.slug+' published example '+input,()=>assert.equal(convert(t.slug,input),expected));}}
