@@ -28,7 +28,10 @@ for(const file of files){
 }
 for(const u of urls){assert.ok(u.startsWith(origin+'/'));const route=u.slice(origin.length);await fs.access(path.join(root,route.endsWith('/')?route+'index.html':route));}
 for(const t of tools)assert.ok(urls.includes(origin+'/tools/'+t.slug+'/'));
-assert.equal(tools.length,6);
+assert.equal(tools.length,5);
+assert.ok(!urls.some(u=>u.includes('chanakya-to-unicode')));
+await assert.rejects(fs.access(path.join(root,'tools/chanakya-to-unicode/index.html')));
+const lock=JSON.parse(await fs.readFile('package-lock.json','utf8'));assert.ok(!Object.keys(lock.packages).some(k=>k.includes('npm-hindi-converter')));
 assert.ok(!urls.includes(origin+'/404.html'));
 const robots=await fs.readFile(path.join(root,'robots.txt'),'utf8');assert.ok(robots.includes('Sitemap: '+origin+'/sitemap.xml'));
 console.log('Static SEO and navigation audit passed:',files.length,'HTML pages;',urls.length,'indexable URLs;',tools.length,'converter routes.');
