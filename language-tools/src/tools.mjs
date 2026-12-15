@@ -5,4 +5,6 @@ export const tools=[
 {slug:'anmol-lipi-to-unicode',title:'Anmol Lipi to Unicode',lang:'Punjabi',from:'Anmol Lipi',to:'Unicode Gurmukhi',sample:'gurmuKI',expected:'ਗੁਰਮੁਖੀ',description:'Convert Anmol Lipi text into Unicode Gurmukhi. Use the output in a Unicode-compatible font such as Raavi or Noto Sans Gurmukhi.'}
 ,
 {"slug":"chanakya-to-unicode","title":"Chanakya to Unicode","lang":"Hindi","from":"Chanakya","to":"Unicode Hindi","sample":"ÚUæÁSÍæÙ","expected":"राजस्थान","description":"Convert Chanakya-encoded Hindi text into Unicode Devanagari. Confirm the source font and review vowel signs, conjuncts and punctuation before using the result in a document."}
+,
+{"slug":"devlys-to-unicode","title":"DevLys 010 to Unicode","lang":"Hindi","from":"DevLys 010","to":"Unicode Hindi","sample":"gSA","expected":"है।","description":"Convert standard DevLys 010 text using its shared Kruti Dev 010 encoding. Other DevLys versions are not supported. Review punctuation and mixed-language text before use."}
 ];
