@@ -9,11 +9,11 @@
     "preview": "python3 -m http.server 8080 --directory out"
   },
   "dependencies": {
-    "@kovapdf/krutidev-unicode": "*",
-    "@atthebunga/gurmukhi-legacy": "*",
+    "@kovapdf/krutidev-unicode": "1.0.1",
+    "@atthebunga/gurmukhi-legacy": "0.1.0",
     "npm-hindi-converter": "0.1.2"
   },
   "devDependencies": {
-    "esbuild": "^0.25.0"
+    "esbuild": "0.25.12"
   }
 }
