@@ -8,7 +8,6 @@ test('Kruti Dev conjunct',()=>assert.equal(convert('kruti-dev-to-unicode','izdk'
 test('Kruti Dev vowel and word spacing',()=>assert.equal(convert('kruti-dev-to-unicode','esjk  uke'),'मेरा  नाम'));
 test('Kruti Dev reph',()=>assert.equal(convert('kruti-dev-to-unicode','deZ'),'कर्म'));
 test('Unicode pre-base vowel',()=>assert.equal(convert('unicode-to-kruti-dev','दिन'),'fnu'));
-test('Chanakya documented sample with conjuncts and matras',()=>assert.equal(convert('chanakya-to-unicode','ÚUæÁSÍæÙ çßçÙØæð»'),'राजस्थान विनियोग'));
 
 // DevLys 010 common mapping: independently documented gSA = है। (openworkstand.com/devlys-to-unicode).
 test('DevLys 010 documented sentence ending',()=>assert.equal(convert('devlys-to-unicode','gSA'),'है।'));
@@ -16,3 +15,5 @@ test('DevLys common 010 glyphs',()=>assert.equal(convert('devlys-to-unicode','Hk
 
 import {editorial} from '../src/editorial.mjs';
 for(const t of tools){for(const [input,expected] of editorial[t.slug].examples){test(t.slug+' published example '+input,()=>assert.equal(convert(t.slug,input),expected));}}
+
+test('deferred Chanakya engine is unavailable',()=>assert.throws(()=>convert('chanakya-to-unicode','abc')));
