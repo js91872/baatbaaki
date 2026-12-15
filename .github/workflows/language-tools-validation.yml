@@ -21,8 +21,14 @@ jobs:
       - run: npm rebuild esbuild
       - run: npm test
       - run: npm run build
+      - run: node tests/audit-build.mjs
+      - run: npm ls --all --json > dependency-tree.json
+      - run: npm audit --omit=dev --audit-level=high
       - uses: actions/upload-artifact@v4
         with:
           name: baatbaaki-unapproved-preview
-          path: language-tools/out
+          path: |
+            language-tools/out
+            language-tools/package-lock.json
+            language-tools/dependency-tree.json
           if-no-files-found: error
