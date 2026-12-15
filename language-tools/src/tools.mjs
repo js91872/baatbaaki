@@ -3,8 +3,7 @@ export const tools=[
 {slug:'unicode-to-kruti-dev',title:'Unicode to Kruti Dev',lang:'Hindi',from:'Unicode Hindi',to:'Kruti Dev 010',sample:'भारत सरकार',expected:'Hkkjr ljdkj',description:'Prepare Unicode Hindi text for a workflow that specifically requires Kruti Dev 010. Paste the resulting encoded text into your editor and apply the correct legacy font.'},
 {slug:'asees-to-unicode',title:'Asees to Unicode',lang:'Punjabi',from:'Asees',to:'Unicode Gurmukhi',sample:'fJ',expected:'ਇ',description:'Convert Asees-encoded Punjabi text to Unicode Gurmukhi for modern applications. Verify the original font before converting; other Punjabi legacy encodings are not interchangeable.'},
 {slug:'anmol-lipi-to-unicode',title:'Anmol Lipi to Unicode',lang:'Punjabi',from:'Anmol Lipi',to:'Unicode Gurmukhi',sample:'gurmuKI',expected:'ਗੁਰਮੁਖੀ',description:'Convert Anmol Lipi text into Unicode Gurmukhi. Use the output in a Unicode-compatible font such as Raavi or Noto Sans Gurmukhi.'}
-,
-{"slug":"chanakya-to-unicode","title":"Chanakya to Unicode","lang":"Hindi","from":"Chanakya","to":"Unicode Hindi","sample":"ÚUæÁSÍæÙ","expected":"राजस्थान","description":"Convert Chanakya-encoded Hindi text into Unicode Devanagari. Confirm the source font and review vowel signs, conjuncts and punctuation before using the result in a document."}
+
 ,
 {"slug":"devlys-to-unicode","title":"DevLys 010 to Unicode","lang":"Hindi","from":"DevLys 010","to":"Unicode Hindi","sample":"gSA","expected":"है।","description":"Convert standard DevLys 010 text using its shared Kruti Dev 010 encoding. Other DevLys versions are not supported. Review punctuation and mixed-language text before use."}
 ];
