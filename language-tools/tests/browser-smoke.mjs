@@ -16,7 +16,7 @@ try{
   await page.goto(origin);await page.screenshot({path:'screenshots/home-'+viewport.width+'.png',fullPage:true});
   for(const t of tools){
    const response=await page.goto(origin+'/tools/'+t.slug+'/');assert.equal(response.status(),200);
-   await page.locator('#sample').click();assert.equal(await page.locator('#output').inputValue(),t.expected,t.slug);
+   await page.locator('#sample').click();assert.equal(await page.locator('#output').inputValue(),t.expected,t.slug+' status: '+await page.locator('#status').textContent()+' errors: '+errors.join('; '));
    assert.equal(await page.locator('#download').isEnabled(),true);
    const [download]=await Promise.all([page.waitForEvent('download'),page.locator('#download').click()]);assert.equal(download.suggestedFilename(),t.slug+'.txt');const stream=await download.createReadStream();const chunks=[];for await(const chunk of stream)chunks.push(chunk);assert.equal(Buffer.concat(chunks).toString('utf8'),t.expected);
    await page.screenshot({path:'screenshots/'+t.slug+'-'+viewport.width+'.png',fullPage:true});
