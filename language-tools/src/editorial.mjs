@@ -18,12 +18,6 @@ examples:[['gSA','है।'],['Hkkjr fnu deZ','भारत दिन कर्
 tips:[['Only some words are correct','Verify the complete font name in your source file. Other versions or custom encodings may differ even when the rendered letters look similar.'],['A document contains both DevLys and Unicode','Select separate runs of legacy text. Converting the entire mixed document can change text that is already correct.'],['Numbers or punctuation look different','Check dates, reference numbers and amounts directly against the displayed original rather than relying on visual similarity.']],
 workflow:'Duplicate the document, select a representative paragraph in DevLys 010 and compare the Unicode result in a Devanagari font. If the sample contains unexpected substitutions, stop and identify the original encoding.'
 },
-'chanakya-to-unicode':{
-intro:'Chanakya uses its own legacy mapping, so text copied from a Chanakya document should not be processed with a Kruti Dev converter. The raw text can contain accented Latin letters that represent Hindi glyphs.',
-examples:[['ÚUæÁSÍæÙ','राजस्थान'],['ÚUæÁSÍæÙ çßçÙØæð»','राजस्थान विनियोग']],
-tips:[['Accented Latin characters appear in the input','Keep these characters exactly as copied. Removing accents or running a Latin-text cleanup before conversion may destroy the encoded Hindi.'],['Copied PDF text does not match the document','Try the original editable source. Some PDFs contain embedded subsets or character mappings that prevent recovery of the original Chanakya sequence.'],['Conjuncts or vowel signs look wrong','Check the displayed original word by word. Do not replace ambiguous characters globally until the intended text has been established.']],
-workflow:'Copy a short sample from an editable Chanakya document, preserving every character. Convert it, open the result in a Unicode Hindi font and compare it with the source before processing longer text.'
-},
 'asees-to-unicode':{
 intro:'Asees is a legacy Punjabi font encoding. Use this converter for Gurmukhi text copied from documents explicitly using Asees, not for Roman Punjabi transliteration or Shahmukhi.',
 examples:[['fJ','ਇ']],
