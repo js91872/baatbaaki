@@ -9,3 +9,7 @@ test('Kruti Dev vowel and word spacing',()=>assert.equal(convert('kruti-dev-to-u
 test('Kruti Dev reph',()=>assert.equal(convert('kruti-dev-to-unicode','deZ'),'कर्म'));
 test('Unicode pre-base vowel',()=>assert.equal(convert('unicode-to-kruti-dev','दिन'),'fnu'));
 test('Chanakya documented sample with conjuncts and matras',()=>assert.equal(convert('chanakya-to-unicode','ÚUæÁSÍæÙ çßçÙØæð»'),'राजस्थान विनियोग'));
+
+// DevLys 010 common mapping: independently documented gSA = है। (openworkstand.com/devlys-to-unicode).
+test('DevLys 010 documented sentence ending',()=>assert.equal(convert('devlys-to-unicode','gSA'),'है।'));
+test('DevLys common 010 glyphs',()=>assert.equal(convert('devlys-to-unicode','Hkkjr fnu deZ'),'भारत दिन कर्म'));
