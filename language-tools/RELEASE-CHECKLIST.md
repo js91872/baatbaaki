@@ -3,8 +3,8 @@
 Status: development preview, not approved for public distribution.
 
 ## Before cutover
-- Confirm latest CI success, inspect screenshots and verify all six converter pages.
-- Resolve Chanakya copyright/permission notice and mapping provenance; verify exact other third-party notices against installed files.
+- Confirm latest CI success, inspect screenshots and verify all five converter pages.
+- Confirm Chanakya code and dependency are excluded; verify exact notices and mapping provenance for remaining libraries.
 - Independently validate representative real legacy documents. Automated examples do not establish exhaustive accuracy.
 - Test receiving mail at admin@baatbaaki.com.
 - Export old sitemap and Search Console indexed URLs; retain old deployment, DNS records and backup.
