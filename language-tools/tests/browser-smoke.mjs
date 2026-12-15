@@ -27,5 +27,5 @@ try{
   }
   assert.deepEqual(errors,[]);await context.close();
  }
- console.log('Six converters passed Chromium smoke tests at desktop and mobile viewport sizes.');
+ console.log('Five converters passed Chromium smoke tests at desktop and mobile viewport sizes.');
 }finally{await browser?.close();server.kill();}
