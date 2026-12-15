@@ -30,7 +30,7 @@ jobs:
             dest="license-evidence/$(echo "$pkg" | tr '/@' '__')"
             mkdir -p "$dest"
             cp "node_modules/$pkg/package.json" "$dest/"
-            find "node_modules/$pkg" -maxdepth 2 -type f \\( -iname 'license*' -o -iname 'licence*' -o -iname 'copying*' -o -iname 'notice*' \\) -exec cp {} "$dest/" \\;
+            find "node_modules/$pkg" -maxdepth 2 -type f \( -iname 'license*' -o -iname 'licence*' -o -iname 'copying*' -o -iname 'notice*' \) -exec cp {} "$dest/" \;
           done
           node -e 'for(const p of ["@kovapdf/krutidev-unicode","@atthebunga/gurmukhi-legacy","npm-hindi-converter"]){const m=require("./node_modules/"+p+"/package.json");console.log(p,m.version,JSON.stringify(m.license),JSON.stringify(m.repository));}'
       - run: npm audit --omit=dev --audit-level=high
