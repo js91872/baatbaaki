@@ -1,0 +1,3 @@
+# BaatBaaki — isolated redevelopment
+
+Pre-release static website. Do not publish. Run npm install, npm test, npm run build inside language-tools. Node 22 recommended. Four library adapters are unverified. DevLys and Chanakya are not implemented; document conversion and typing tests are out of scope for this snapshot. Pin audited dependencies and commit lockfile before release. Review licenses, source mappings, unsupported characters, complex text and mobile behavior. No fonts bundled. Source references: https://github.com/KovaPDF/krutidev-unicode and https://www.npmjs.com/package/@atthebunga/gurmukhi-legacy . Existing production files remain untouched. Serve only out/ after approval and hosting verification.
