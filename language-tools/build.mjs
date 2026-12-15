@@ -9,9 +9,10 @@ await fs.rm(out,{recursive:true,force:true});
 await fs.mkdir(out,{recursive:true});
 await build({entryPoints:['src/app.mjs'],outfile:'out/app.js',bundle:true,minify:true,platform:'browser',format:'iife'});
 await fs.copyFile('src/style.css','out/style.css');
+await fs.copyFile('THIRD-PARTY-NOTICES.txt','out/third-party-notices.txt');
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const header='<a class="skip" href="#main">Skip to content</a><header><nav aria-label="Main navigation"><a class="brand" href="/">BaatBaaki<small lang="hi">बात बाकी</small></a><div class="links"><a href="/tools/">Converters</a><a href="/guides/">Guides</a><a href="/about/">About</a></div></nav></header>';
-const footer='<footer><strong>BaatBaaki</strong><p>Indian language tools · Browser-based conversion</p><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/contact/">Contact</a></footer>';
+const footer='<footer><strong>BaatBaaki</strong><p>Indian language tools · Browser-based conversion</p><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/disclaimer/">Disclaimer</a><a href="/contact/">Contact</a><a href="/third-party-notices.txt">Third-party notices</a></footer>';
 async function page(route,title,desc,body,schema=[],index=true){
 const canonical=origin+route;
 if(index)urls.push(canonical);
