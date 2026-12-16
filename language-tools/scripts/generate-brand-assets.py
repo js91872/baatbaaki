@@ -6,7 +6,7 @@ from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.boundsPen import BoundsPen
 
 ROOT = Path(__file__).resolve().parents[1] / 'src'
-BLUE = '#2464a5'
+BLUE = '#1469c5'
 INK = '#202b39'
 MUTED = '#3d5874'
 FONT = '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
@@ -38,7 +38,7 @@ favicon = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="im
 logo = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 555 112" role="img" aria-labelledby="title desc">'
         '<title id="title">BaatBaaki</title><desc id="desc">Hindi and Punjabi Font Converters</desc>'
         f'<g transform="translate(4 8)">{mark_svg()}</g>'
-        '<text x="118" y="64" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" fill="#215b95">BaatBaaki</text>'
+        '<text x="118" y="64" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" fill="#145da8">BaatBaaki</text>'
         '<text x="120" y="93" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#3d5874">Hindi &amp; Punjabi Font Converters</text></svg>')
 (ROOT/'logo.svg').write_text(logo)
 
