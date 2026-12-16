@@ -1,4 +1,4 @@
-BaatBaaki third-party notices — DEVELOPMENT PREVIEW ONLY
+BaatBaaki third-party notices
 
 @kovapdf/krutidev-unicode 1.0.1
 MIT License
