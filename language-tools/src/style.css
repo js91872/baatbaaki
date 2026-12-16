@@ -20,6 +20,17 @@ nav .brand { font-size: 26px; font-weight: 700; color: #215b95; }
 nav .links { display: flex; gap: 24px; flex-wrap: wrap; }
 nav .links a { font-size: 15px; color: #233e5a; padding: 6px 0; }
 nav .links a:hover { text-decoration: underline; }
+.menu-toggle { display: none; }
+.site-nav { position: relative; }
+.site-nav .links { align-items: center; gap: 20px; }
+.nav-group { position: relative; }
+.nav-group summary { color: #233e5a; font-size: 15px; cursor: pointer; padding: 7px 0; font-weight: 600; }
+.nav-group summary:hover, .nav-group[open] summary { color: var(--blue); text-decoration: underline; }
+.nav-submenu { position: absolute; right: 0; top: 100%; z-index: 20; width: min(330px, calc(100vw - 32px)); padding: 8px; background: #fff; border: 1px solid var(--border); box-shadow: 0 5px 16px #223d591a; }
+.nav-submenu a { display: block; padding: 8px 10px !important; line-height: 1.4; }
+.nav-submenu a + a { border-top: 1px solid #e8eff6; }
+.nav-submenu small { color: var(--muted); font-size: 13px; }
+.nav-about { font-weight: 600; }
 main { min-height: 65vh; padding-top: 28px; padding-bottom: 40px; }
 h1 { font-size: clamp(26px, 3.5vw, 36px); line-height: 1.25; margin: 0 0 12px; }
 h2 { font-size: 23px; line-height: 1.35; margin: 30px 0 12px; }
@@ -73,7 +84,7 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
 footer p { margin-bottom: 6px; }
 footer a { display: inline-block; margin-right: 16px; padding: 8px 0; }
-a:focus-visible, button:focus-visible, textarea:focus-visible, input:focus-visible { outline: 3px solid #8bb9e8; outline-offset: 3px; }
+a:focus-visible, button:focus-visible, summary:focus-visible, textarea:focus-visible, input:focus-visible { outline: 3px solid #8bb9e8; outline-offset: 3px; }
 .skip { position: absolute; left: 12px; top: -100px; padding: 10px; background: #fff; z-index: 10; }
 .skip:focus { top: 8px; }
 .editorial { max-width: 80ch; margin-top: 28px; }
@@ -90,8 +101,17 @@ code { overflow-wrap: anywhere; }
   header nav, main, footer { padding: 16px; }
   header nav { gap: 8px 12px; }
   header nav .brand { font-size: 22px; }
-  header nav .links { width: auto; gap: 12px; }
-  header nav .links a { font-size: 14px; padding: 6px 0; }
+  .menu-toggle { display: inline-block; margin-left: auto; min-height: 44px; }
+  header nav .links { display: none; width: 100%; gap: 0; padding: 6px 0 0; align-items: stretch; }
+  header nav .links.is-open { display: flex; flex-direction: column; }
+  header nav .links a { font-size: 15px; padding: 9px 0; }
+  .nav-group { width: 100%; border-top: 1px solid var(--border); }
+  .nav-group summary { min-height: 44px; display: flex; align-items: center; font-size: 16px; }
+  .nav-group summary::marker { content: ''; }
+  .nav-group summary::-webkit-details-marker { display: none; }
+  .nav-submenu { position: static; width: 100%; box-shadow: none; border: 0; border-top: 1px solid var(--border); background: #f7fbff; padding: 0 10px; }
+  .nav-submenu a { padding: 10px 8px !important; min-height: 44px; }
+  .nav-about { width: 100%; border-top: 1px solid var(--border); }
   .tool-picker { padding: 0; gap: 7px; margin: 12px 0 18px; }
   .tool-picker a { font-size: 13px; min-height: 38px; padding: 5px 9px; }
   .tool-landing h1 { font-size: 26px; }
