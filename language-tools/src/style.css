@@ -26,6 +26,22 @@ h2 { font-size: 23px; line-height: 1.35; margin: 30px 0 12px; }
 h3 { font-size: 18px; line-height: 1.45; }
 p { max-width: 80ch; margin: 0 0 16px; }
 .hero { max-width: 800px; padding: 8px 0 2px; }
+.tool-landing .hero { padding: 0; }
+.tool-landing h1 { margin-bottom: 6px; }
+.tool-landing > p, .tool-landing .hero p { color: var(--muted); margin-bottom: 12px; }
+.tool-picker { max-width: none; display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px; padding: 0; margin: 14px 0 20px; }
+.tool-picker a { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 12px; border: 1px solid var(--border); border-radius: 4px; background: var(--pale); font-size: 14px; font-weight: 600; text-decoration: none; }
+.tool-picker a:hover { border-color: #91b9df; background: #e7f2fc; }
+.quick-tool { margin: 0; }
+.quick-tool h2 { margin: 0 0 2px; }
+.quick-tool > p { color: var(--muted); margin-bottom: 10px; }
+.quick-tool .panel { padding: 16px; }
+.quick-tool textarea { min-height: 155px; }
+.tool-directory h2 { margin-top: 26px; }
+.tool-directory .tile { padding: 12px 15px; }
+.tool-directory .tile small { margin-top: 1px; }
+.tile-action { display: block; margin-top: 8px; font-size: 14px; font-weight: 600; }
+.supporting { margin-top: 24px; }
 .lead { font-size: 17px; color: var(--muted); }
 .grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
 .tile, .panel { border: 1px solid var(--border); border-radius: 4px; background: #fff; }
@@ -71,10 +87,16 @@ article.editorial { margin-top: 0; }
 .example-table code { font: 17px/1.5 Arial,"Nirmala UI",sans-serif; }
 code { overflow-wrap: anywhere; }
 @media(max-width:650px) {
-  nav, main, footer { padding: 16px; }
-  nav { gap: 8px; }
-  nav .links { width: 100%; gap: 22px; }
-  nav .links a { padding: 6px 0; }
+  header nav, main, footer { padding: 16px; }
+  header nav { gap: 8px 12px; }
+  header nav .brand { font-size: 22px; }
+  header nav .links { width: auto; gap: 12px; }
+  header nav .links a { font-size: 14px; padding: 6px 0; }
+  .tool-picker { padding: 0; gap: 7px; margin: 12px 0 18px; }
+  .tool-picker a { font-size: 13px; min-height: 38px; padding: 5px 9px; }
+  .tool-landing h1 { font-size: 26px; }
+  .quick-tool .panel { padding: 12px; }
+  .quick-tool textarea { min-height: 115px; }
   h1 { font-size: 28px; }
   h2 { font-size: 21px; }
   .grid, .workspace { grid-template-columns: 1fr; }
