@@ -101,7 +101,7 @@ code { overflow-wrap: anywhere; }
 @media(max-width:650px) {
   header nav, main, footer { padding: 16px; }
   header nav { gap: 8px 12px; }
-  .brand img { width: 260px; }
+  .brand img { width: min(260px, calc(100vw - 116px)); }
   .menu-toggle { display: inline-block; margin-left: auto; min-height: 44px; }
   header nav .links { display: none; width: 100%; gap: 0; padding: 6px 0 0; align-items: stretch; }
   header nav .links.is-open { display: flex; flex-direction: column; }
@@ -129,4 +129,3 @@ code { overflow-wrap: anywhere; }
   .actions button:not(.primary) { flex: 1 1 auto; }
   button { min-height: 44px; }
 }
-@media(max-width:380px) { .brand img { width: 210px; } }
