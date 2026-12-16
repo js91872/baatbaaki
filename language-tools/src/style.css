@@ -16,11 +16,8 @@ header { background: #eaf4ff; border-bottom: 1px solid var(--border); }
 nav, main, footer { max-width: 1080px; margin: auto; padding: 20px 24px; }
 nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
 nav a { text-decoration: none; }
-nav .brand { display: inline-flex; align-items: center; gap: 10px; color: #215b95; flex: 0 1 auto; min-width: 0; }
-.brand img { display: block; width: 42px; height: 42px; flex: none; }
-.brand-copy { display: flex; flex-direction: column; line-height: 1.18; min-width: 0; }
-.brand-copy strong { font-size: 24px; font-weight: 700; }
-.brand-copy small { font-size: 11px; font-weight: 500; color: #3d5874; line-height: 1.25; }
+nav .brand { display: inline-flex; align-items: center; min-width: 0; }
+.brand img { display: block; width: 300px; height: auto; max-width: 100%; }
 nav .links { display: flex; gap: 24px; flex-wrap: wrap; }
 nav .links a { font-size: 15px; color: #233e5a; padding: 6px 0; }
 nav .links a:hover { text-decoration: underline; }
@@ -104,10 +101,7 @@ code { overflow-wrap: anywhere; }
 @media(max-width:650px) {
   header nav, main, footer { padding: 16px; }
   header nav { gap: 8px 12px; }
-  header nav .brand { gap: 8px; }
-  .brand img { width: 36px; height: 36px; }
-  .brand-copy strong { font-size: 20px; }
-  .brand-copy small { font-size: 10px; max-width: 175px; }
+  .brand img { width: min(260px, calc(100vw - 116px)); }
   .menu-toggle { display: inline-block; margin-left: auto; min-height: 44px; }
   header nav .links { display: none; width: 100%; gap: 0; padding: 6px 0 0; align-items: stretch; }
   header nav .links.is-open { display: flex; flex-direction: column; }
